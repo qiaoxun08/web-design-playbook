@@ -1,26 +1,15 @@
 # Contributing
 
-Contributions should preserve the skill’s purpose: transferable design judgment without copying a private visual identity.
+Contributions should make the project more useful, understandable, and safe to adapt.
 
-## Good contributions
+## Before opening a PR
 
-- Improve clarity, accessibility, responsive behavior, or motion semantics.
-- Add generalized examples that do not depend on private assets or data.
-- Strengthen the lightweight audit without turning it into a rigid design police.
-- Fix tests, documentation, packaging, or portability issues.
+- Keep the public scope focused.
+- Add or update tests for behavioral changes.
+- Run the project checks locally.
+- Do not commit credentials, private paths, real user data, or proprietary assets.
+- Explain the user-visible reason for a change, not only the implementation.
 
-## Boundary
+## Review standard
 
-Do not submit:
-
-- proprietary palettes, screenshots, logos, slogans, or project names;
-- credentials, real URLs, personal paths, or user data;
-- full copies of private application architecture;
-- design rules that force one exact aesthetic on every project.
-
-Run before submitting:
-
-```bash
-npm test
-npm run audit -- .
-```
+A good contribution improves the product experience, documentation, accessibility, performance, or maintainability without making the project harder to understand.

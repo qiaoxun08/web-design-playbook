@@ -4,10 +4,11 @@
   "private": false,
   "type": "module",
   "license": "MIT",
-  "description": "面向高可信数字产品的设计工程 Skill：战略层级、克制视觉、交互架构、可访问动效与技术叙事。",
+  "description": "让产品第一眼就像一个完整作品：战略层级、克制视觉、交互证明和技术叙事。",
   "scripts": {
     "audit": "node scripts/design-audit.mjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "check": "npm test && npm run audit -- ."
   },
   "devDependencies": {
     "vitest": "^2.1.8"

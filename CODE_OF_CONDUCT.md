@@ -1,22 +1,10 @@
 # Code of Conduct
 
-## Purpose
+Participation should be constructive, specific, and respectful.
 
-This project is a shared design-engineering skill. Participation should remain constructive, specific, and respectful.
-
-## Expected behavior
-
-- Critique design decisions, not people.
+- Critique work and decisions, not people.
 - Explain tradeoffs with examples or evidence.
 - Respect accessibility, privacy, licensing, and originality boundaries.
-- Keep discussions useful for people from different disciplines and cultures.
+- Keep discussions useful across design, engineering, product, and community contexts.
 
-## Unacceptable behavior
-
-- Harassment, discrimination, personal attacks, or deliberate intimidation.
-- Publishing private information, credentials, or proprietary source material.
-- Submitting copied visual identities, assets, or confidential architecture.
-
-## Enforcement
-
-Maintainers may edit, reject, or remove contributions that violate these principles. Report concerns through the repository security or maintainer contact channel without including real secrets.
+Harassment, discrimination, private-information disclosure, and proprietary source submission are not acceptable.

@@ -55,12 +55,26 @@ npm run audit -- .
 
 The skill contains generalized principles and abstract examples only. It does not include private design tokens, screenshots, code, or project identity.
 
+## Requirements
+
+- Node.js 20+
+- npm 10+
+- A modern evergreen browser for the playground or demo
+
+## Project status
+
+Active. The public scope is intentionally focused, documented, tested, and safe to adapt.
+
 ## Documentation
 
 - `README_CN.md` — Chinese introduction
 - `LICENSE` — MIT
 - `CONTRIBUTING.md` — contribution boundaries
 - `SECURITY.md` — security reporting
+- `ARCHITECTURE.md` — project structure and boundaries
+- `CONTRIBUTING.md` — contribution boundaries
+- `SECURITY.md` — security reporting
+- `CODE_OF_CONDUCT.md` — community expectations
 - `CHANGELOG.md` — release history
 
 ## License
