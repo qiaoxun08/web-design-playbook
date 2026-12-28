@@ -1,6 +1,9 @@
 # Web Design Playbook
-
-> **中文简介：** 面向高可信数字产品的设计工程 Skill，帮助 Agent 构建具有战略层级、克制视觉、交互架构、可访问动效与清晰技术叙事的高质量网页体验。
+> **让产品第一眼就像一个完整作品。**
+>
+> 网页设计工程 Skill：用战略层级、克制视觉、真实交互证明和技术叙事，把产品门面做得有说服力、可访问、可落地。
+>
+> A design-engineering skill for turning product promises into persuasive, accessible, technically credible web experiences.
 
 
 [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -8,6 +11,12 @@
 A Codex Agent Skill for designing high-trust digital products with strategic hierarchy, restrained art direction, meaningful interaction, accessible motion, and selective technical storytelling.
 
 This is not a theme, component library, or visual clone. It is a working design methodology for product landing pages, developer tools, simulations, interactive demos, creative coding showcases, and open-source project front pages.
+
+## Why teams download it
+
+- The first viewport proves the idea instead of describing it.
+- The interaction exposes the mechanism instead of hiding it behind marketing copy.
+- The repository is usable, testable, responsive, and safe to adapt.
 
 ## Design objective
 

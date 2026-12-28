@@ -1,10 +1,19 @@
 # Web Design Playbook
+> **让产品第一眼就像一个完整作品。**
+>
+> 网页设计工程 Skill：用战略层级、克制视觉、真实交互证明和技术叙事，把产品门面做得有说服力、可访问、可落地。
 
 [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 一个用于设计高可信数字产品的 Codex Agent Skill，强调战略层级、克制的视觉指导、有意义的交互、可访问动效，以及有选择性的技术叙事。
 
 它不是主题、组件库或视觉复制品，而是一套适用于产品首页、开发者工具、模拟器、交互 Demo、创意编程展示和开源项目门面的工作方法。
+
+## 为什么值得下载
+
+- 首屏直接证明产品价值，而不是堆砌营销文案。
+- 交互会暴露核心机制，方便理解和二次开发。
+- 仓库可运行、可测试、可响应式适配，也方便安全改造。
 
 ## 设计目标
 
