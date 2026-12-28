@@ -1,65 +1,78 @@
-# Reference Notes
+# Strategic Reference
 
-This file contains generalized design direction. It deliberately omits exact
-production tokens, project names, private copy, screenshots, and source code.
+These notes describe transferable design direction. Exact production tokens,
+private copy, screenshots, and source architecture are intentionally excluded.
 
-## Composition recipes
+## Narrative architecture
 
-### Editorial product hero
+### Product-led hero
 
-Use a two-column hero when the product has a visible artifact:
+Use a two-part composition when the product has a visible artifact:
 
-- Left: one short eyebrow, a large promise, one paragraph, one primary action.
-- Right: the actual output, simulator, preview, or interaction.
-- Keep the visual proof larger than a thumbnail but smaller than a full
-  application screenshot.
+- **Promise:** a concrete outcome in plain language.
+- **Evidence:** the artifact, simulation, preview, or interaction itself.
 
-For narrow screens, put the promise first and the proof second.
+The proof should be large enough to inspect but should not impersonate a full
+product screenshot. On narrow screens, preserve the promise before the proof.
 
-### Interactive lab
+### Interactive product surface
 
-Treat the demo as an instrument:
+Treat the playground as a designed instrument:
 
-- Put controls in a sticky panel on desktop and a natural stacked section on
-  mobile.
-- Group controls by mental model: input, parameters, output.
-- Show 4–7 live metrics. More than ten becomes noise.
-- Include pause/reset and one action that demonstrates the main behavior.
+- organize controls by intent rather than implementation;
+- separate input, parameters, state, and output;
+- show only decision-relevant metrics;
+- preserve stable control and metric dimensions;
+- expose pause, reset, export, or recovery when state can continue over time.
 
-### Technical showcase
+### Technical proof
 
-Explain the mechanism in three short beats:
+Make the mechanism legible in three beats:
 
-1. The input or trigger.
-2. The transformation or state change.
-3. The visible result.
+1. **Trigger** — the user or system input.
+2. **Model** — the meaningful transformation.
+3. **Evidence** — the result that can be observed or verified.
 
-Use a small diagram or numbered strip only if it reduces ambiguity.
+Use diagrams only when they reduce ambiguity.
 
-## Token worksheet
+## Visual system worksheet
 
-Fill these in per project instead of copying another site:
+Fill these roles independently for every project:
 
-| Role | Guidance |
+| Role | Strategic purpose |
 |---|---|
-| Canvas | A quiet field that supports the artifact |
-| Ink | High-contrast primary text |
-| Muted | Secondary copy with readable contrast |
-| Accent | One memorable action or phrase |
-| Support A | Optional pastel for data or illustration |
-| Support B | Optional pastel for a second state |
-| Radius | Choose a consistent scale and use it sparingly |
-| Type display | Characterful, tight, and readable |
-| Type body | Calm, generous line height |
+| Field | Quiet substrate for content and artifact |
+| Ink | Primary meaning and high contrast |
+| Secondary ink | Supporting information without visual competition |
+| Accent | Decision, state, or memorable phrase |
+| Supporting tone A | Data, illustration, or secondary state |
+| Supporting tone B | Optional second state |
+| Display voice | Authority, pace, and product character |
+| Body voice | Clarity, rhythm, and sustained reading |
+| Surface language | Flat, translucent, or material—chosen for function |
+| Motion language | Energetic, restrained, mechanical, organic, or cinematic |
 
-## Quality bar
+## Motion semantics
 
-A strong result should be:
+Choose motion because it explains behavior:
 
-- understandable without instructions;
-- visually calm at rest;
-- memorable when interacted with;
-- fast enough to feel immediate;
-- explicit about state and errors;
-- respectful of reduced motion and keyboard users;
-- specific to the product rather than a generic component gallery.
+- **Spring** — weight, interruption, and physical return.
+- **Stagger** — hierarchy or ordered arrival.
+- **Progress** — work, validation, or system state.
+- **Morph** — relationship between two representations.
+- **Transition** — spatial continuity or navigation context.
+- **Idle motion** — use sparingly, only when the product has ambient behavior.
+
+## Performance and accessibility
+
+- Prefer transform and opacity.
+- Avoid layout-changing animation in dense interfaces.
+- Provide pause/reset for continuous systems.
+- Implement `prefers-reduced-motion`.
+- Maintain stable focus order and visible focus treatment.
+- Keep text and controls usable without hover.
+
+## Distinction rule
+
+Do not seek novelty through random visual effects. Seek distinction through the
+relationship between the product’s real behavior and its interface.

@@ -1,138 +1,175 @@
 ---
 name: web-design-playbook
 description: >-
-  Designs polished, interactive web experiences with editorial hierarchy,
-  restrained color, responsive playgrounds, accessible motion, and credible
-  technical storytelling. Use for landing pages, developer tools, interactive
-  demos, simulation UIs, creative coding showcases, and open-source project
-  front pages.
+  Shapes premium digital products through strategic visual hierarchy,
+  restrained art direction, interaction architecture, accessible motion, and
+  clear technical storytelling. Use for landing pages, developer tools,
+  interactive demos, simulations, creative coding showcases, product labs, and
+  high-trust open-source project front pages.
 ---
 
 # Web Design Playbook
 
-Use this skill when the user wants a website that feels designed, not merely
-assembled. The goal is a page where the product, the interaction, and the
-engineering story are understandable within seconds.
+Use this skill when a website must communicate quality before it explains
+detail. The objective is not decorative polish; it is a coherent product
+narrative in which positioning, interface behavior, and technical credibility
+reinforce one another.
 
-## Core principles
+## Design stance
 
-1. **Explain the product before decorating it.**
-   The first viewport should answer three questions: what is it, why is it
-   interesting, and what can I do next.
+### 1. Strategic clarity precedes visual expression
 
-2. **Use layout as the main design tool.**
-   Build hierarchy with alignment, spacing, column rhythm, line length, and
-   deliberate asymmetry. Do not rely on gradients, glass effects, excessive
-   shadows, or decorative cards to create structure.
+Establish the product promise before choosing a layout. The first viewport
+should resolve four questions without interpretation:
 
-3. **Keep the visual system restrained.**
-   Use one dominant ink color, one warm or cool neutral field, and one primary
-   accent. Add at most one or two supporting pastels. Do not introduce a new
-   color merely because a section looks empty.
+- What is this?
+- Why does it matter?
+- What makes it credible?
+- What should the visitor do next?
 
-4. **Make the hero demonstrate the idea.**
-   Put the actual interaction, simulation, preview, generated artifact, or
-   meaningful motion beside the headline. A static illustration is weaker than
-   a small live proof.
+Avoid abstract brand language when a concrete outcome can be shown.
 
-5. **Let type carry personality.**
-   Use a compact display/body pairing. Display type can be large, tight, and
-   slightly unexpected; body copy should remain calm and readable. Keep the
-   page to at most two font families.
+### 2. Composition creates authority
 
-6. **Motion should explain state.**
-   Prefer springs, inertia, staggered entrances, progress, and reversible
-   transitions over decorative loops. Respect `prefers-reduced-motion` and
-   provide a visible way to pause or reset interactive demos.
+Build hierarchy through proportion, alignment, negative space, line length,
+and controlled asymmetry. Structure should remain legible before color,
+effects, or illustration are applied.
 
-7. **Controls are part of the product.**
-   Sliders, selectors, toggles, seeds, metrics, and export actions should look
-   like a coherent instrument panel, not a pile of form fields.
+Do not manufacture hierarchy with repeated cards, decorative gradients,
+excessive blur, or arbitrary badges.
 
-8. **Design the proof surface.**
-   Include a playground, preview, screenshot, GIF, or minimal live demo near
-   the top. The README should show the outcome before explaining the internals.
+### 3. Art direction should be controlled
 
-9. **Keep technical credibility visible.**
-   Name the important mechanism—simulation, parser, state machine, cache,
-   scheduler, rendering loop—without dumping the whole architecture. A short
-   “how it works” strip is better than a giant architecture diagram.
+Use a limited visual system:
 
-10. **Design for the real viewport.**
-    Check desktop, narrow laptop, tablet, and mobile. Avoid fixed heights for
-    content, make panels stack in a sensible order, and keep interactive
-    controls reachable.
+- one dominant ink;
+- one quiet field;
+- one decisive accent;
+- at most two supporting tones.
 
-## Recommended page anatomy
+Color should communicate state, emphasis, or meaning. Typography should create
+character without compromising reading performance. Prefer one display voice
+and one body voice.
 
-Use this as a flexible structure, not a rigid template:
+### 4. The product proof is part of the narrative
 
-1. Compact identity bar with a short wordmark and one utility action.
-2. Hero with a plain-language promise and a live proof surface.
-3. Playground or product surface with controls and live metrics.
-4. Three short proof points: mechanism, interaction, and practical use.
-5. Installation or quick-start block.
-6. Privacy, accessibility, or performance notes when relevant.
-7. License and repository links.
+Place the real interaction, generated artifact, simulation, preview, or
+measurable output beside the promise. The artifact should make the product
+understandable before documentation is read.
 
-## Color and surface guidance
+A live proof is stronger than a decorative illustration. A concise GIF is
+stronger than a generic screenshot.
 
-- Choose a background with a slight paper, ink, or mineral character.
-- Keep primary text high-contrast and secondary text visibly quieter.
-- Use borders and spacing to separate content before using shadows.
-- Avoid large blurred “glass” surfaces unless transparency is functionally
-  necessary. If transparency is necessary, retain a solid fallback.
-- Do not use gradients as the primary source of hierarchy.
-- Keep accent usage sparse: CTA, active state, key metric, or one phrase.
+### 5. Motion must carry semantics
 
-## Motion and interaction guidance
+Use motion to communicate causality, weight, progress, hierarchy, or system
+state. Springs, inertia, staged transitions, and reversible interactions are
+preferred over ornamental loops.
 
-- Use `transform` and `opacity` for smooth, inexpensive movement.
-- For physics motion, make the input explicit and expose the important
-  parameters in the demo.
-- For stateful animation, show the state: running, paused, complete, stale,
-  low-confidence, or reduced.
-- Do not animate every section on scroll. Reserve animation for orientation,
-  feedback, and memorable product moments.
-- Always include keyboard operation and visible focus styles.
+Every animated system should expose:
 
-## Documentation guidance
+- its trigger;
+- its current state;
+- a pause or reset path;
+- a reduced-motion behavior;
+- a non-visual or keyboard-safe equivalent.
 
-The public front page should include:
+### 6. Controls should feel engineered
 
-- a short, concrete value proposition;
-- one image or GIF showing the real result;
-- one copy-paste quick start;
-- the smallest useful usage example;
-- a plain explanation of the main mechanism;
-- privacy and deployment notes when the tool processes user data;
-- tests and build commands;
-- a license.
+Treat interactive controls as a coherent instrument, not a collection of form
+fields. Group them by user intent: input, parameters, state, and output.
 
-Do not publish raw internal architecture, private endpoints, real user data,
-production paths, secret configuration, or a complete copy of the source
-project’s visual identity.
+Surface only metrics that change decisions. Preserve stable dimensions so
+values do not cause layout shifts.
 
-## “Hide the recipe” rule
+### 7. Technical storytelling should be selective
 
-This skill intentionally preserves the design logic but not a complete clone of
-the author’s system. When applying it:
+Explain the mechanism that creates the value:
 
-- change the exact palette, typography, spacing, naming, and copy;
-- vary the hero composition and control placement;
-- keep the principles but introduce a new visual metaphor;
-- avoid reproducing proprietary screenshots, assets, slogans, or project names;
-- do not expose exact production values or private implementation details.
+1. the input or trigger;
+2. the transformation or state model;
+3. the observable result.
 
-## Before delivery
+Name the important algorithm, protocol, constraint, or performance decision.
+Do not publish a complete architecture merely to appear sophisticated.
 
-Verify:
+### 8. Responsive behavior is part of the concept
 
-- [ ] The first viewport communicates the product.
-- [ ] The live demo or proof is visible and usable.
-- [ ] The design still works with animation disabled.
-- [ ] Mobile stacking and overflow are intentional.
-- [ ] Keyboard focus and labels are present.
-- [ ] No private paths, tokens, domains, or personal data are included.
-- [ ] README shows the result before the implementation details.
-- [ ] The design feels specific to the product, not like a generic UI kit.
+Recompose for the viewport instead of shrinking the desktop page. Preserve
+reading order, control access, proof visibility, and interaction intent across
+mobile, tablet, laptop, and wide desktop layouts.
+
+### 9. Trust is designed
+
+For tools that process personal or operational data, make boundaries explicit:
+
+- what stays local;
+- what is uploaded;
+- where secrets are held;
+- what is persisted;
+- how exports are generated;
+- what the user can delete or disable.
+
+### 10. Open-source presentation is a product surface
+
+The repository front page should establish outcome, evidence, installation,
+usage, accessibility, privacy, and licensing in that conceptual order.
+
+The result should appear before internal details. Public documentation should
+omit private endpoints, production paths, credentials, real data, proprietary
+screenshots, and unnecessary architecture.
+
+## Recommended narrative structure
+
+Use this as a flexible composition:
+
+1. **Identity** — restrained wordmark and one utility action.
+2. **Promise** — one precise outcome.
+3. **Proof** — live interaction, artifact, simulation, or preview.
+4. **Instrument** — controls, metrics, and visible state.
+5. **Mechanism** — three concise principles or implementation ideas.
+6. **Adoption** — installation and the smallest useful example.
+7. **Trust** — privacy, accessibility, performance, and deployment notes.
+8. **Stewardship** — license, testing, and project status.
+
+## Quality criteria
+
+A successful result should be:
+
+- immediately understandable;
+- visually calm at rest;
+- memorable during interaction;
+- technically credible;
+- fast and stable;
+- explicit about state and failure;
+- accessible by keyboard and reduced-motion settings;
+- specific to the product rather than a generic component library.
+
+## Originality boundary
+
+This skill preserves transferable design logic while intentionally withholding
+a complete copy of any source system.
+
+When applying it:
+
+- derive new palette relationships, type scales, spacing, and visual metaphors;
+- vary the hero composition and control architecture;
+- rewrite all public copy;
+- use original or licensed assets only;
+- remove project names, private concepts, screenshots, and production values;
+- make the resulting system belong to the new product.
+
+## Pre-delivery review
+
+Verify before presenting:
+
+- [ ] The product promise is specific and testable.
+- [ ] The proof appears near the promise.
+- [ ] The interaction communicates meaningful state.
+- [ ] The visual system remains coherent without animation.
+- [ ] Responsive layouts preserve intent rather than merely fitting.
+- [ ] Keyboard, focus, contrast, and reduced motion are handled.
+- [ ] Privacy and data boundaries are explicit where relevant.
+- [ ] Documentation leads with the outcome.
+- [ ] No private paths, credentials, domains, data, or identities remain.
+- [ ] The design is recognizable as a system, not a collection of effects.

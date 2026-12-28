@@ -1,38 +1,62 @@
-# Web Design Playbook Skill
+# Web Design Playbook
 
-A reusable Codex Agent Skill for designing restrained, interactive, technically credible web experiences.
+A Codex Agent Skill for designing high-trust digital products with strategic hierarchy, restrained art direction, meaningful interaction, accessible motion, and selective technical storytelling.
 
-This skill extracts the useful design logic from a set of polished local projects without copying their exact palette, typography, copy, assets, private architecture, or project identity. The emphasis is on:
+This is not a theme, component library, or visual clone. It is a working design methodology for product landing pages, developer tools, simulations, interactive demos, creative coding showcases, and open-source project front pages.
 
-- editorial hierarchy and deliberate layout;
-- live proof surfaces and interactive playgrounds;
-- accessible, stateful motion;
-- technical storytelling without architecture dumps;
-- responsive product UI;
-- privacy-safe examples and Mock data;
-- README-first open-source presentation.
+## Design objective
+
+The skill helps an agent turn a product into a coherent public experience:
+
+- Positioning becomes a clear, testable promise.
+- The product proof appears before implementation detail.
+- Controls behave like an intentional instrument.
+- Motion communicates state rather than decoration.
+- Responsive layouts preserve the concept at every viewport.
+- Privacy, accessibility, and performance become part of the design.
+- Public documentation reveals enough value without exposing private systems.
+
+## What is intentionally hidden
+
+The skill preserves transferable design logic but omits:
+
+- exact production palettes and typography;
+- private copy, slogans, and naming;
+- proprietary screenshots and visual assets;
+- complete component structures;
+- internal architecture and production configuration.
+
+Each application should produce a new visual system rather than a reproduction.
+
+## Contents
+
+| File | Purpose |
+|---|---|
+| `SKILL.md` | Core design stance, narrative structure, and delivery review |
+| `reference.md` | Strategic composition, visual-system, and motion guidance |
+| `examples.md` | Application patterns and common anti-patterns |
+| `scripts/design-audit.mjs` | Lightweight automated design/security review |
+| `tests/design-audit.test.mjs` | Audit rule tests |
 
 ## Install
-
-Copy the folder into your personal skills directory:
 
 ```bash
 cp -R web-design-playbook-skill ~/.agents/skills/web-design-playbook
 ```
 
-Or include it in a repository at `.agents/skills/web-design-playbook/` when the skill should travel with the project.
+For project-scoped use, place the folder at `.agents/skills/web-design-playbook/`.
 
 ## Use
 
-Ask Codex to design or review a landing page, interactive demo, developer tool, simulation UI, creative coding showcase, or open-source project front page. The skill is intended to trigger when design quality, landing pages, demos, visual polish, or interaction design are part of the request.
+Invoke the skill when a request involves:
 
-## Included
-
-- `SKILL.md` — core design instructions and delivery checklist.
-- `reference.md` — composition recipes and a private-token worksheet.
-- `examples.md` — abstract usage patterns and anti-patterns.
-- `scripts/design-audit.mjs` — lightweight audit for paths, credential-like strings, motion fallback, glass styling, and palette entropy.
-- `tests/design-audit.test.mjs` — tests for the audit rules.
+- landing-page design;
+- interactive product surfaces;
+- simulation or creative-coding UI;
+- developer-tool presentation;
+- visual polish and interaction quality;
+- responsive experience design;
+- open-source project storytelling.
 
 ## Audit
 
@@ -42,11 +66,7 @@ npm test
 npm run audit -- .
 ```
 
-The audit is intentionally lightweight. It is a prompt for design and security review, not a replacement for visual QA or semantic privacy review.
-
-## Privacy
-
-The skill contains no private project names, real design tokens, personal copy, screenshots, credentials, or production paths. It teaches principles and generalized patterns only.
+The audit identifies local absolute paths, credential-like literals, missing reduced-motion handling, decorative glass styling, palette entropy, and type-system fragmentation. It is a prompt for review, not a substitute for visual QA or semantic privacy analysis.
 
 ## License
 
