@@ -1,15 +1,47 @@
 {
-  "name": "web-design-playbook-skill",
-  "version": "0.1.0",
+  "name": "web-design-playbook",
+  "version": "0.2.0",
   "private": false,
   "type": "module",
   "license": "MIT",
-  "description": "A restrained, interactive web design skill with a lightweight design audit.",
+  "description": "A professional design-engineering skill for premium interactive web experiences, accessible motion, and credible product storytelling.",
   "scripts": {
     "audit": "node scripts/design-audit.mjs",
     "test": "vitest run"
   },
   "devDependencies": {
     "vitest": "^2.1.8"
-  }
+  },
+  "keywords": [
+    "agent-skill",
+    "web-design",
+    "design-engineering",
+    "interaction-design",
+    "accessibility",
+    "motion",
+    "developer-tools"
+  ],
+  "homepage": "https://github.com/qiaoxun08/web-design-playbook",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qiaoxun08/web-design-playbook.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qiaoxun08/web-design-playbook/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "SKILL.md",
+    "reference.md",
+    "examples.md",
+    "scripts",
+    "README.md",
+    "README_CN.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md"
+  ]
 }

@@ -145,6 +145,18 @@ A successful result should be:
 - accessible by keyboard and reduced-motion settings;
 - specific to the product rather than a generic component library.
 
+## Scope boundary
+
+This skill is not:
+
+- a component library or page template;
+- permission to imitate another product’s identity;
+- a mandate to animate every surface;
+- a substitute for product strategy, accessibility review, or privacy review;
+- a reason to expose private architecture for visual credibility.
+
+Use it to make deliberate design decisions, not to accumulate effects.
+
 ## Originality boundary
 
 This skill preserves transferable design logic while intentionally withholding

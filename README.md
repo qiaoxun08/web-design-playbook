@@ -1,5 +1,7 @@
 # Web Design Playbook
 
+[![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A Codex Agent Skill for designing high-trust digital products with strategic hierarchy, restrained art direction, meaningful interaction, accessible motion, and selective technical storytelling.
 
 This is not a theme, component library, or visual clone. It is a working design methodology for product landing pages, developer tools, simulations, interactive demos, creative coding showcases, and open-source project front pages.
