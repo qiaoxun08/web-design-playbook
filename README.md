@@ -1,5 +1,8 @@
 # Web Design Playbook
 
+> **中文简介：** 面向高可信数字产品的设计工程 Skill，帮助 Agent 构建具有战略层级、克制视觉、交互架构、可访问动效与清晰技术叙事的高质量网页体验。
+
+
 [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A Codex Agent Skill for designing high-trust digital products with strategic hierarchy, restrained art direction, meaningful interaction, accessible motion, and selective technical storytelling.
