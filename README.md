@@ -1,82 +1,36 @@
 # Web Design Playbook
 
-[![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+**Give visitors something to try on the first screen.** An agent skill for turning a product description into a clear headline, a working demonstration and one obvious next step.
 
-> **让产品第一眼就像一个完整作品，而不是一堆组件。**
->
-> 网页设计工程 Skill：用战略层级、克制视觉、真实交互证明和技术叙事，把产品门面做得有说服力、可访问、可落地。
->
-> Make the product obvious. A design-engineering skill for turning product promises into persuasive, accessible, technically credible web experiences.
+[简体中文](README_CN.md) · [Read the skill](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-![Web Design Playbook](assets/playbook-hero.svg)
+![Playbook illustration with headline and interface hierarchy](assets/playbook-hero.svg)
 
-## Why teams download it
+## Try it on a developer tool
 
-- It turns product positioning into a clear first viewport.
-- It treats the live demo as part of the story.
-- It combines visual restraint with technical credibility.
-- It covers responsive behavior, privacy, accessibility, and documentation.
-- It is a methodology, not a theme or component clone.
+| Design choice | Example for a form scanner |
+| --- | --- |
+| Headline | Turn a paper survey into an editable spreadsheet. |
+| First action | Load a sample survey without signing in. |
+| Proof | Edit one uncertain answer and download the corrected row. |
 
-## Quick start
+[See three worked examples](examples.md) · [Review checklist](reference.md)
+
+## Install in Codex
 
 ```bash
-git clone https://github.com/qiaoxun08/web-design-playbook.git
-# place it in your skills directory
+mkdir -p "$HOME/.agents/skills"
+git clone --depth 1 https://github.com/qiaoxun08/web-design-playbook.git "$HOME/.agents/skills/web-design-playbook"
 ```
 
-## How it works
+> Use web-design-playbook to review my homepage. Identify the visitor’s first task. Propose one headline, one working demo and one primary action. Show the mobile reading order and a keyboard-only path through the demo.
 
-1. Define the product promise.
-2. Put a real proof surface beside it.
-3. Make controls and state feel intentional.
-4. Explain only the mechanism that creates value.
-5. Ship documentation that leads with the outcome.
-
-## What is inside
-
-| Area | What you get |
-|---|---|
-| Strategy | Product promise, proof, narrative, adoption |
-| Visual | Hierarchy, composition, typography, restrained color |
-| Interaction | Playground, controls, motion semantics, state |
-| Quality | Accessibility, responsive continuity, privacy, performance |
-| Packaging | README-first open-source presentation |
-
-## Minimal usage
+For an optional code check, run this from your project root with Node.js 20+.
 
 ```bash
-npm install
-npm test
-npm run audit -- .
+node "$HOME/.agents/skills/web-design-playbook/scripts/design-audit.mjs" ./src
 ```
 
-## Privacy and boundaries
+The [script](scripts/design-audit.mjs) flags patterns such as excessive colors and missing reduced-motion handling per file. Check layout and interactions in a browser.
 
-The skill contains generalized principles and abstract examples only. It does not include private design tokens, screenshots, code, or project identity.
-
-## Requirements
-
-- Node.js 20+
-- npm 10+
-- A modern evergreen browser for the playground or demo
-
-## Project status
-
-Active. The public scope is intentionally focused, documented, tested, and safe to adapt.
-
-## Documentation
-
-- `README_CN.md` — Chinese introduction
-- `LICENSE` — MIT
-- `CONTRIBUTING.md` — contribution boundaries
-- `SECURITY.md` — security reporting
-- `ARCHITECTURE.md` — project structure and boundaries
-- `CONTRIBUTING.md` — contribution boundaries
-- `SECURITY.md` — security reporting
-- `CODE_OF_CONDUCT.md` — community expectations
-- `CHANGELOG.md` — release history
-
-## License
-
-MIT.
+[Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)

@@ -1,72 +1,36 @@
 # Web Design Playbook
 
-[![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+**让访客在首屏就能试出产品的价值。** 这套 Agent Skill 帮你决定标题说什么、演示放哪里、下一步让用户做什么，适合开源项目、开发工具和交互演示。
 
-> **让产品第一眼就像一个完整作品，而不是一堆组件。**
->
-> 网页设计工程 Skill：用战略层级、克制视觉、真实交互证明和技术叙事，把产品门面做得有说服力、可访问、可落地。
->
-> Make the product obvious. A design-engineering skill for turning product promises into persuasive, accessible, technically credible web experiences.
+[English](README.md) · [阅读技能](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-![Web Design Playbook](assets/playbook-hero.svg)
+![标题与界面层级示意图](assets/playbook-hero.svg)
 
-## 为什么值得下载
+## 用一个表单识别工具试试
 
-- It turns product positioning into a clear first viewport.
-- It treats the live demo as part of the story.
-- It combines visual restraint with technical credibility.
-- It covers responsive behavior, privacy, accessibility, and documentation.
-- It is a methodology, not a theme or component clone.
+| 设计决策 | 可以怎样落地 |
+| --- | --- |
+| 首屏标题 | 把纸质问卷变成可以修改的 Excel 表格。 |
+| 第一步 | 不用登录，直接加载一张样例问卷。 |
+| 演示重点 | 改掉一个识别不确定的答案，下载表格核对结果。 |
 
-## 快速开始
+[三个应用示例](examples.md) · [评审清单](reference.md)
+
+## 安装到 Codex
 
 ```bash
-git clone https://github.com/qiaoxun08/web-design-playbook.git
-# place it in your skills directory
+mkdir -p "$HOME/.agents/skills"
+git clone --depth 1 https://github.com/qiaoxun08/web-design-playbook.git "$HOME/.agents/skills/web-design-playbook"
 ```
 
-## 工作方式
+> 用 web-design-playbook 评审我的首页。先判断访客最想完成的任务，再给出一个标题、一个能操作的演示和一个主要按钮。列出手机上的阅读顺序，以及只用键盘完成演示的操作路径。
 
-1. Define the product promise.
-2. Put a real proof surface beside it.
-3. Make controls and state feel intentional.
-4. Explain only the mechanism that creates value.
-5. Ship documentation that leads with the outcome.
-
-## 项目内容
-
-| Area | What you get |
-|---|---|
-| Strategy | Product promise, proof, narrative, adoption |
-| Visual | Hierarchy, composition, typography, restrained color |
-| Interaction | Playground, controls, motion semantics, state |
-| Quality | Accessibility, responsive continuity, privacy, performance |
-| Packaging | README-first open-source presentation |
-
-## 最小使用方式
+**可选的代码检查**需要 Node.js 20+，在目标项目根目录运行以下命令。
 
 ```bash
-npm install
-npm test
-npm run audit -- .
+node "$HOME/.agents/skills/web-design-playbook/scripts/design-audit.mjs" ./src
 ```
 
-## 隐私与边界
+[脚本](scripts/design-audit.mjs)会逐个文件提示颜色过多、缺少减少动态效果处理等问题。布局和交互仍需在浏览器中验证。
 
-The skill contains generalized principles and abstract examples only. It does not include private design tokens, screenshots, code, or project identity.
-
-## 文档
-
-- `README.md` — English introduction
-- `LICENSE` — MIT
-- `CONTRIBUTING.md` — 贡献边界
-- `SECURITY.md` — 安全反馈
-- `ARCHITECTURE.md` — 项目结构与边界
-- `CONTRIBUTING.md` — 贡献边界
-- `SECURITY.md` — 安全反馈
-- `CODE_OF_CONDUCT.md` — 社区准则
-- `CHANGELOG.md` — 版本记录
-
-## License
-
-MIT。
+[架构](ARCHITECTURE.md) · [贡献指南](CONTRIBUTING.md) · [安全反馈](SECURITY.md) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
