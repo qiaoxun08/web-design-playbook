@@ -1,0 +1,15 @@
+{
+  "name": "web-design-playbook-skill",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "A restrained, interactive web design skill with a lightweight design audit.",
+  "scripts": {
+    "audit": "node scripts/design-audit.mjs",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}
