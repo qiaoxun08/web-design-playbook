@@ -1,12 +1,10 @@
 # Web Design Playbook
 
-**Give visitors something to try on the first screen.** An agent skill for turning a product description into a clear headline, a working demonstration and one obvious next step.
+A homepage review checklist packaged as a coding agent skill. The example below covers the headline, sample data and export flow for a form scanner.
 
 [简体中文](README_CN.md) · [Read the skill](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-![Playbook illustration with headline and interface hierarchy](assets/playbook-hero.svg)
-
-## Try it on a developer tool
+## Example homepage review
 
 | Design choice | Example for a form scanner |
 | --- | --- |

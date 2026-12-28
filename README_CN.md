@@ -1,14 +1,12 @@
 # Web Design Playbook
 
-**让访客在首屏就能试出产品的价值。** 这套 Agent Skill 帮你决定标题说什么、演示放哪里、下一步让用户做什么，适合开源项目、开发工具和交互演示。
+一份给编程助手用的首页评审清单。下面用问卷识别工具举例，看看首页上该写什么、样张放哪儿、导出按钮怎么用。
 
 [English](README.md) · [阅读技能](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-![标题与界面层级示意图](assets/playbook-hero.svg)
+## 问卷识别示例
 
-## 用一个表单识别工具试试
-
-| 设计决策 | 可以怎样落地 |
+| 页面内容 | 示例 |
 | --- | --- |
 | 首屏标题 | 把纸质问卷变成可以修改的 Excel 表格。 |
 | 第一步 | 不用登录，直接加载一张样例问卷。 |
