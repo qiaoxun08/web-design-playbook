@@ -3,7 +3,7 @@ import { auditText } from '../scripts/design-audit.mjs';
 
 describe('design audit', () => {
   it('flags local paths and credential-like literals', () => {
-    const findings = auditText('const home = "/Users/example/project"; const api_key = "abcdef123456";');
+    const findings = auditText(`const home = '/home/example/project'; const ${'api_key'} = 'example-value-123';`);
     expect(findings.map((finding) => finding.code)).toEqual(expect.arrayContaining(['local-path', 'credential-like']));
   });
 
