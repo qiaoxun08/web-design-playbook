@@ -38,11 +38,13 @@ Skill 保留可迁移的方法，但不包含：
 
 ## 安装
 
+将本仓库 clone 到 Skills 目录：
+
 ```bash
-cp -R web-design-playbook-skill ~/.agents/skills/web-design-playbook
+git clone <本仓库地址> ~/.agents/skills/web-design-playbook
 ```
 
-如果希望随项目分发，可放在 `.agents/skills/web-design-playbook/`。
+如果希望随项目分发，可 clone 到 `.agents/skills/web-design-playbook/`。这是一个开源 Skill 包，不是仅供个人使用的私有技能。
 
 ## License
 

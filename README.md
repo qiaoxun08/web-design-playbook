@@ -40,11 +40,13 @@ Each application should produce a new visual system rather than a reproduction.
 
 ## Install
 
+Clone this repository into your skills directory:
+
 ```bash
-cp -R web-design-playbook-skill ~/.agents/skills/web-design-playbook
+git clone <this-repository> ~/.agents/skills/web-design-playbook
 ```
 
-For project-scoped use, place the folder at `.agents/skills/web-design-playbook/`.
+For project-scoped use, clone it into `.agents/skills/web-design-playbook/`. This is an open-source skill package, not a private personal-only skill.
 
 ## Use
 
