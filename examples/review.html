@@ -104,9 +104,20 @@
   const homeLink = document.querySelector('[data-home-link]');
   if (homeLink) {
     const isLocalBundle =
-      (location.hostname === '127.0.0.1' && location.port === '4191') ||
-      (location.hostname === 'localhost' && location.port === '4191');
-    homeLink.href = isLocalBundle ? 'http://127.0.0.1:3010/' : 'https://xunqiao.xyz/';
+      (location.hostname === '127.0.0.1' || location.hostname === 'localhost') &&
+      location.port === '4191';
+    const homeBase = isLocalBundle ? 'http://127.0.0.1:3010' : 'https://xunqiao.xyz';
+    const fromParam = new URLSearchParams(location.search).get('from');
+    const cameFromXunqiao = fromParam === 'home' || fromParam === 'projects';
+    const entryHistoryLength = window.history.length;
+    homeLink.href = `${homeBase}${fromParam === 'projects' ? '/projects' : '/'}`;
+    homeLink.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      if (cameFromXunqiao && window.history.length === entryHistoryLength && window.history.length > 1) {
+        event.preventDefault();
+        window.history.back();
+      }
+    });
   }
   const answer = document.querySelector('select');
   const preview = document.querySelector('output');
