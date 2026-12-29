@@ -2,7 +2,7 @@
 
 访客能不能只用键盘，把纸上的一个答案改对并下载？一个给编程助手用的首页评审 Skill，附能离线操作的 HTML 案例和零依赖 Node.js 检查器。
 
-[在线体验](https://qiaoxun08.github.io/web-design-playbook/) · [English](README.md) · [阅读技能](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[在线体验](https://demo.xunqiao.xyz/web-design-playbook/)（[海外 / GitHub Pages 备用](https://qiaoxun08.github.io/web-design-playbook/)）· [更多项目](https://xunqiao.xyz/projects) · [English](README.md) · [阅读技能](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [![在浏览器中校对问卷并下载一行 CSV](assets/review.png)](examples/review.html)
 

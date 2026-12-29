@@ -20,6 +20,9 @@
   header, footer, .slip { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
   header { padding: 1.6rem 0; border-bottom: 1px solid var(--ink); }
   header span, .slip, small { font: bold .8rem/1.5 ui-monospace, monospace; letter-spacing: .06em; }
+  .header-meta { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+  .home-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .45rem; font: bold .8rem/1.5 ui-monospace, monospace; letter-spacing: .04em; text-decoration: none; white-space: nowrap; color: var(--accent); border-radius: .3rem; }
+  .home-link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: .25em; }
   main { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 7vw; padding: clamp(3rem,9vw,8rem) 0; }
   h1 { font: 500 clamp(2.6rem,5.6vw,5.5rem)/1 Georgia, serif; margin: 1.1rem 0 1.5rem; letter-spacing: -.045em; }
   em, small { color: var(--accent); }
@@ -43,7 +46,7 @@
   @media (max-width: 760px) { main { grid-template-columns: 1fr; gap: 1.5rem; } }
   @media (prefers-reduced-motion: reduce) { button { transition: none; } }
 </style>
-<header><strong>Web Design Playbook</strong><span>FIELD NOTE / 01</span></header>
+<header><strong>Web Design Playbook</strong><div class="header-meta"><span>FIELD NOTE / 01</span><a class="home-link" href="https://xunqiao.xyz/" data-home-link>← Xunqiao</a></div></header>
 <main>
   <section>
     <small>FROM PAPER TO CSV</small>
@@ -66,6 +69,13 @@
   <a href="../reference.md">Review checklist ↗</a>
 </footer>
 <script>
+  const homeLink = document.querySelector('[data-home-link]');
+  if (homeLink) {
+    const isLocalBundle =
+      (location.hostname === '127.0.0.1' && location.port === '4191') ||
+      (location.hostname === 'localhost' && location.port === '4191');
+    homeLink.href = isLocalBundle ? 'http://127.0.0.1:3010/' : 'https://xunqiao.xyz/';
+  }
   const answer = document.querySelector('select');
   const preview = document.querySelector('output');
   const matchStatus = document.getElementById('match-status');

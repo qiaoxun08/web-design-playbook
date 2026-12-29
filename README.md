@@ -2,7 +2,7 @@
 
 Can a visitor correct one survey answer and download it using only a keyboard? Review a homepage with this agent skill, an offline HTML exercise and a dependency-free Node.js checker.
 
-[Live demo](https://qiaoxun08.github.io/web-design-playbook/) · [简体中文](README_CN.md) · [Read the skill](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[Live demo](https://demo.xunqiao.xyz/web-design-playbook/) ([GitHub Pages fallback](https://qiaoxun08.github.io/web-design-playbook/)) · [More projects](https://xunqiao.xyz/projects) · [简体中文](README_CN.md) · [Read the skill](SKILL.md) · [![CI](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/qiaoxun08/web-design-playbook/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [![A keyboard exercise with a real CSV download](assets/review.png)](examples/review.html)
 
