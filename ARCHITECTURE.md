@@ -14,4 +14,4 @@
 
 ## Distribution boundary
 
-This is a portable Agent Skill package. It contains no private project identity, design tokens, screenshots, application code, or production configuration.
+The offline exercise and its screenshot use a synthetic survey. The CLI reads local files and emits rule names, relative paths and line numbers. It has no network or browser dependency.

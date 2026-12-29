@@ -8,7 +8,7 @@
   "scripts": {
     "audit": "node scripts/design-audit.mjs",
     "test": "vitest run",
-    "check": "npm test && npm run audit -- ."
+    "check": "npm test && npm run audit -- examples --strict"
   },
   "devDependencies": {
     "vitest": "^2.1.8"
@@ -37,6 +37,8 @@
     "SKILL.md",
     "reference.md",
     "examples.md",
+    "examples",
+    "assets/review.png",
     "scripts",
     "README.md",
     "README_CN.md",

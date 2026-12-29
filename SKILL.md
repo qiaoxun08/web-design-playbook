@@ -1,19 +1,31 @@
 ---
 name: web-design-playbook
 description: >-
-  Shapes premium digital products through strategic visual hierarchy,
-  restrained art direction, interaction architecture, accessible motion, and
-  clear technical storytelling. Use for landing pages, developer tools,
-  interactive demos, simulations, creative coding showcases, product labs, and
-  high-trust open-source project front pages.
+  Review or build a product homepage, open-source README or interactive demo.
+  Use when visitors need a clearer first action, a working example, or a
+  mobile and keyboard path from headline to verifiable result.
 ---
 
 # Web Design Playbook
 
-Use this skill when a website must communicate quality before it explains
-detail. The objective is not decorative polish; it is a coherent product
-narrative in which positioning, interface behavior, and technical credibility
-reinforce one another.
+## Start with the visitor's task
+
+For a review, keep the source unchanged unless edits were requested. Identify
+the intended visitor and what they can accomplish before signing up. Trace one
+real path through the current page. Report the first obstacle with a screenshot
+or file location where available, a proposed change and a concrete retest.
+Distinguish observed failures from hypotheses. Preserve existing copy and
+brand constraints when requested.
+
+For implementation, make one useful task work end to end. Use the
+[examples](examples.md) to pick a comparable interaction and the
+[worksheet](reference.md) for the layout. The [offline example](examples/review.html)
+shows a corrected field flowing into a real CSV. Test the artifact itself.
+
+For a local code review, run `node <skill-directory>/scripts/design-audit.mjs <source-directory> --json`
+if Node.js is available. These are per-file hints. Check shared styles before
+reporting a missing fallback. If browser testing is unavailable, identify what
+remains unverified.
 
 ## Design stance
 

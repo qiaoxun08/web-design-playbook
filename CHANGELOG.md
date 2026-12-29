@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Practice a keyboard review with a real CSV download in an offline HTML example.
+- Add relative locations, JSON and strict mode. Fix the CLI on Unicode paths and detect empty scans.
+
 ## 0.2.0
 
 - Reframed the skill as an open-source design-engineering methodology.
