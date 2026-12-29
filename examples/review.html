@@ -33,7 +33,11 @@
   button { background: var(--accent); color: var(--card); font-weight: 650; transition: background-color .16s; }
   button:hover { background: var(--ink); }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-  output { display: block; margin: 1rem 0; font: .9rem/1.8 ui-monospace, monospace; }
+  .preview-row { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; margin: 1rem 0; }
+  output { display: block; margin: 0; font: .9rem/1.8 ui-monospace, monospace; }
+  .match-status { display: inline-flex; align-items: center; padding: .2rem .55rem; border-radius: .3rem; border: 1px solid var(--ink); font: bold .76rem/1.4 ui-monospace, monospace; letter-spacing: .04em; }
+  .match-status[data-state="matched"] { background: var(--accent); color: var(--card); border-color: var(--accent); }
+  .match-status[data-state="mismatch"] { background: var(--highlight); color: var(--ink); border-color: var(--ink); }
   footer { border-top: 1px solid var(--line); padding-top: 1rem; font-size: .94rem; }
   footer p { max-width: 63ch; }
   @media (max-width: 760px) { main { grid-template-columns: 1fr; gap: 1.5rem; } }
@@ -50,7 +54,10 @@
     <div class="slip"><span>SURVEY / A-17</span><mark>Paper ✓ Design</mark></div>
     <label for="answer">Program on the draft</label>
     <select id="answer"><option>Robotics</option><option>Design</option><option>Media</option></select>
-    <output for="answer" aria-live="polite"></output>
+    <div class="preview-row">
+      <output for="answer" aria-live="polite"></output>
+      <span id="match-status" class="match-status" aria-live="polite"></span>
+    </div>
     <button>Download CSV</button>
   </form>
 </main>
@@ -61,8 +68,14 @@
 <script>
   const answer = document.querySelector('select');
   const preview = document.querySelector('output');
+  const matchStatus = document.getElementById('match-status');
   function update() {
     preview.textContent = 'CSV → A-17,' + answer.value;
+    const matched = answer.value === 'Design';
+    matchStatus.dataset.state = matched ? 'matched' : 'mismatch';
+    matchStatus.textContent = matched
+      ? 'Matched · Paper says Design'
+      : 'Mismatch · Paper says Design';
   }
   answer.addEventListener('input', update);
   update();
