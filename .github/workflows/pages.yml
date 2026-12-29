@@ -1,0 +1,35 @@
+name: Deploy Pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage review exercise as GitHub Pages root
+        run: |
+          mkdir -p dist-pages
+          node -e '
+            const fs = require("node:fs");
+            const html = fs.readFileSync("examples/review.html", "utf8")
+              .replace("href=\"../reference.md\"", "href=\"https://github.com/qiaoxun08/web-design-playbook/blob/main/reference.md\"");
+            fs.writeFileSync("dist-pages/index.html", html, "utf8");
+          '
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-pages
+      - id: deployment
+        uses: actions/deploy-pages@v4
