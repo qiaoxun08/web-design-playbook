@@ -5,46 +5,78 @@
 <title>One answer, one row · Web Design Playbook</title>
 <style>
   :root {
-    --paper: #f6f3ea;
-    --card: #fffefa;
-    --ink: #1b2d28;
-    --accent: #156650;
-    --line: #c7cfc6;
-    --highlight: #ffdc7f;
-    font: 100%/1.55 system-ui, sans-serif;
+    color-scheme: light dark;
+    --paper: #F2F2F7;
+    --card: #FFFFFF;
+    --surface: #F2F2F7;
+    --ink: #000000;
+    --muted: rgba(60, 60, 67, 0.68);
+    --accent: #0088FF;
+    --accent-text: #0066CC;
+    --match: #34C759;
+    --warn: #FFCC00;
+    --line: rgba(60, 60, 67, 0.14);
+    --sheen: none;
+    --shadow: 0 12px 36px rgba(0, 0, 0, 0.07);
+    font: 100%/1.55 Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
     color: var(--ink);
     background: var(--paper);
   }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #000000;
+      --card: #1C1C1E;
+      --surface: #2C2C2E;
+      --ink: #FFFFFF;
+      --muted: rgba(235, 235, 245, 0.65);
+      --accent: #0091FF;
+      --accent-text: #0091FF;
+      --match: #30D158;
+      --warn: #FFD60A;
+      --line: rgba(255, 255, 255, 0.1);
+      --sheen: inset 0 0.5px 0 rgba(255, 255, 255, 0.08);
+      --shadow: 0 20px 52px rgba(0, 0, 0, 0.48);
+    }
+  }
   * { box-sizing: border-box; }
-  body { margin: auto; padding: 0 6vw 3rem; max-width: 84rem; }
+  body { margin: auto; padding: 0 6vw 3rem; max-width: 84rem; background: var(--paper); color: var(--ink); }
   header, footer, .slip { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-  header { padding: 1.6rem 0; border-bottom: 1px solid var(--ink); }
+  header { padding: 1.4rem 0; border-bottom: 0.5px solid var(--line); }
   header span, .slip, small { font: bold .8rem/1.5 ui-monospace, monospace; letter-spacing: .06em; }
+  header span { color: var(--muted); }
   .header-meta { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
-  .home-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .45rem; font: bold .8rem/1.5 ui-monospace, monospace; letter-spacing: .04em; text-decoration: none; white-space: nowrap; color: var(--accent); border-radius: .3rem; }
-  .home-link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: .25em; }
+  .home-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .65rem; font: bold .8rem/1.5 ui-monospace, monospace; letter-spacing: .04em; text-decoration: none; white-space: nowrap; color: var(--accent-text); border-radius: 9999px; transition: color 140ms ease, background-color 140ms ease; }
+  .home-link:hover { color: var(--ink); background: rgba(120, 120, 128, 0.14); }
   main { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 7vw; padding: clamp(3rem,9vw,8rem) 0; }
-  h1 { font: 500 clamp(2.6rem,5.6vw,5.5rem)/1 Georgia, serif; margin: 1.1rem 0 1.5rem; letter-spacing: -.045em; }
-  em, small { color: var(--accent); }
-  p { max-width: 38ch; }
-  form { padding: clamp(1.3rem,3vw,3rem); background: var(--card); border: 1px solid var(--ink); box-shadow: 8px 8px var(--line); }
-  .slip { padding-bottom: 1rem; border-bottom: 1px dashed var(--line); }
-  mark { background: var(--highlight); color: var(--ink); padding: .1rem .45rem; }
-  label { display: block; margin: 1.8rem 0 .5rem; font-weight: bold; }
+  h1 { font: 700 clamp(2.6rem,5.4vw,5.2rem)/1.03 Inter, system-ui, -apple-system, sans-serif; margin: 1.1rem 0 1.4rem; letter-spacing: -.045em; }
+  em, small { color: var(--accent-text); font-style: normal; }
+  p { max-width: 38ch; color: var(--muted); }
+  p strong { color: var(--ink); }
+  form { padding: clamp(1.5rem,3vw,2.75rem); background: var(--card); border: 0; border-radius: 24px; box-shadow: var(--shadow), var(--sheen); }
+  .slip { padding-bottom: 1rem; border-bottom: 0.5px solid var(--line); }
+  .slip span { color: var(--muted); }
+  mark { background: var(--match); color: #000000; padding: .2rem .7rem; border-radius: 9999px; font-weight: 700; }
+  label { display: block; margin: 1.6rem 0 .55rem; font-weight: 700; color: var(--ink); }
   button, select, a { min-height: 46px; padding: .75rem 1rem; font: inherit; color: inherit; }
-  select, button { width: 100%; border: 1px solid; border-radius: .3rem; background: var(--card); cursor: pointer; }
-  button { background: var(--accent); color: var(--card); font-weight: 650; transition: background-color .16s; }
-  button:hover { background: var(--ink); }
+  select { width: 100%; border: 0; border-radius: 12px; background: var(--surface); color: var(--ink); cursor: pointer; }
+  button { width: 100%; border: 0; border-radius: 9999px; background: var(--accent); color: #000000; font-weight: 700; cursor: pointer; transition: transform 100ms ease-out, filter 140ms ease; }
+  button:hover { filter: brightness(1.06); }
+  button:active { transform: scale(0.97); }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-  .preview-row { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; margin: 1rem 0; }
-  output { display: block; margin: 0; font: .9rem/1.8 ui-monospace, monospace; }
-  .match-status { display: inline-flex; align-items: center; padding: .2rem .55rem; border-radius: .3rem; border: 1px solid var(--ink); font: bold .76rem/1.4 ui-monospace, monospace; letter-spacing: .04em; }
-  .match-status[data-state="matched"] { background: var(--accent); color: var(--card); border-color: var(--accent); }
-  .match-status[data-state="mismatch"] { background: var(--highlight); color: var(--ink); border-color: var(--ink); }
-  footer { border-top: 1px solid var(--line); padding-top: 1rem; font-size: .94rem; }
+  .preview-row { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; margin: 1.15rem 0 1.25rem; }
+  output { display: block; margin: 0; font: .9rem/1.7 ui-monospace, monospace; color: var(--ink); }
+  .match-status { display: inline-flex; align-items: center; padding: .3rem .8rem; border-radius: 9999px; border: 0; font: 700 .78rem/1.4 ui-monospace, monospace; letter-spacing: .03em; }
+  .match-status[data-state="matched"] { background: var(--match); color: #000000; }
+  .match-status[data-state="mismatch"] { background: var(--warn); color: #000000; }
+  footer { border-top: 0.5px solid var(--line); padding-top: 1.2rem; font-size: .94rem; }
   footer p { max-width: 63ch; }
+  footer a { color: var(--accent-text); text-decoration: none; font-weight: 600; border-radius: 9999px; }
+  footer a:hover { text-decoration: underline; text-underline-offset: .25em; }
   @media (max-width: 760px) { main { grid-template-columns: 1fr; gap: 1.5rem; } }
-  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    button, .home-link { transition: none; }
+    button:active { transform: none; }
+  }
 </style>
 <header><strong>Web Design Playbook</strong><div class="header-meta"><span>FIELD NOTE / 01</span><a class="home-link" href="https://xunqiao.xyz/" data-home-link>← Xunqiao</a></div></header>
 <main>
